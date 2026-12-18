@@ -1,7 +1,6 @@
 # Multiplicador de Matrizes em C
 
 ![Language](https://img.shields.io/badge/Language-C-blue.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
 
 Ferramenta em linha de comando desenvolvida em **C** para automatizar o produto entre matrizes de dimensões dinâmicas. O projeto foi criado com o objetivo de **otimizar meus estudos** e validar rapidamente listas de exercícios da disciplina de **Álgebra Linear** na UFCI/RJ, substituindo o cálculo manual repetitivo de produtos escalares por uma execução direta no terminal.
 
